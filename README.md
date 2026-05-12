@@ -1,4 +1,11 @@
 ## Hi there 👋
+I'm Augustine, a software engineer from Perú.
+
+I'm learning frontend and backend development with a focus on React and JavaScript.
+
+I'll be uploading my projects here as I continue with my journey learning!
+
+
 
 <!--
 **D-Augus/D-Augus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
