@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Augustine, a software engineer from Perú.
+I'm Augustine, a Backend / Fullstack developer from Perú.
 
 I'm learning frontend and backend development with a focus on React and JavaScript.
 
